@@ -1,5 +1,8 @@
 package com.rag.dto;
 
-public class UploadResponse {
-
-}
+public record UploadResponse(
+    Long documentId,
+    String fileName,
+    String status,
+    String message
+) {}

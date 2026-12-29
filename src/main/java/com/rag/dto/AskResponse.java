@@ -1,5 +1,8 @@
 package com.rag.dto;
 
-public class AskResponse {
+import java.util.List;
 
-}
+public record AskResponse(
+	String answer,
+	List<Long> sourceDocumentIds
+) {}

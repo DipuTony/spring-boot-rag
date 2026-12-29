@@ -1,5 +1,6 @@
 package com.rag.dto;
 
-public class AskRequest {
-
-}
+public record AskRequest(
+		String question,
+		Long documenetId
+){}
